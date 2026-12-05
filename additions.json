@@ -455,6 +455,22 @@
         "Alistair"
       ],
       "notes": "Happy birthday mark"
+    },
+    {
+      "id": "add-1796493286723",
+      "seq": 1796493286723,
+      "date": "2026-12-04",
+      "game": "Boxcars UK",
+      "winners": [
+        "Alistair"
+      ],
+      "players": [
+        "Dennis",
+        "Lucanor",
+        "Ian",
+        "Alistair"
+      ],
+      "notes": ""
     }
   ],
   "overrides": {
